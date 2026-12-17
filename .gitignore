@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# dữ liệu broker: không phân phối lại
+data/
+
+.env
+*.secret.*
+
+# sinh ra bởi examples/run_example.py
+examples/output/
